@@ -49,7 +49,7 @@ On the left hand side of the colon, the groupings of data, the database itself, 
 
 For our own convenience, this document will refer to both the POSIX API described above, and the GNU libc implementation of the Name Service Switch as both "NSS".
 
-![http://nsscache.googlecode.com/svn/wiki/plain-nss.png](http://nsscache.googlecode.com/svn/wiki/plain-nss.png)
+![http://nsscache.googlecode.com/svn/wiki/plain-nss.png](https://github.com/google/nsscache/blob/master/images/plain-nss.png)
 
 ```
 # /etc/nsswitch.conf
