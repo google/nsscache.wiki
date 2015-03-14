@@ -1,4 +1,4 @@
-_From: [MotivationBehindNssCache](MotivationBehindNssCache.md)._
+_From: [MotivationBehindNssCache](MotivationBehindNssCache)._
 
 
 # NSS Cache
@@ -62,6 +62,6 @@ You can then reduce the amount of supporting infrastructure.
 `nsscache` is easy to deploy -- you can drop this on a single host, roll it out to one thousand, whatever you want.
 
 
-See our [TODO](TODO.md) list for other planned features.
+See our [TODO](TODO) list for other planned features.
 
-There's some [AlternateSolutions](AlternateSolutions.md) that would also satisfy our requirements, and some non-solutions with an explanation of why we didn't think they were suitable.
+There's some [AlternateSolutions](AlternateSolutions) that would also satisfy our requirements, and some non-solutions with an explanation of why we didn't think they were suitable.

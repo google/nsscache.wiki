@@ -1,6 +1,6 @@
-_From [the motivation](MotivationBehindNssCache.md) behind writing the `nsscache` tool._
+_From [the motivation](MotivationBehindNssCache) behind writing the `nsscache` tool._
 
-_Previous: [a background and introduction to the Name Service Switch](BackgroundOnNameServiceSwitch.md)._
+_Previous: [a background and introduction to the Name Service Switch](BackgroundOnNameServiceSwitch)._
 
 # NSS never fails
 
@@ -180,4 +180,4 @@ What specifically causes these failures and slowdowns?  Two areas; those general
 
   * now we're done complaining, I mean isolating the issues and root causes, how do we go about fixing it?
 
-_Next: [Requirements for a solution to these problems](RequirementsForASolution.md)._
+_Next: [Requirements for a solution to these problems](RequirementsForASolution)._

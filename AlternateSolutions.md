@@ -54,4 +54,4 @@ We <3 Python, though.
 
 Sounds good but we haven't found a performance issue yet to require something like that.  Feel free to write it though, good patches gladly accepted.
 
-See also the [TODO](TODO.md) list.
+See also the [TODO](TODO) list.

@@ -1,4 +1,4 @@
-_From [the motivation](MotivationBehindNssCache.md) behind writing the `nsscache` tool_.
+_From [the motivation](MotivationBehindNssCache) behind writing the `nsscache` tool_.
 
 
 ## The POSIX API
@@ -87,4 +87,4 @@ It has several threads to that it can respond to several requests at the same ti
 
 If the cache has the response, it returns it straight away.  If not, it dlopens the NSS module, e.g. `libnss_ldap.so`, waits for the reply, caches it, and then returns it.
 
-_Next: [a description of the problems with this setup](ProblemsWithNssAndDirectoryServices.md)_.
+_Next: [a description of the problems with this setup](ProblemsWithNssAndDirectoryServices)_.
