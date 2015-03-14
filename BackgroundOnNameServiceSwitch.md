@@ -49,7 +49,7 @@ On the left hand side of the colon, the groupings of data, the database itself, 
 
 For our own convenience, this document will refer to both the POSIX API described above, and the GNU libc implementation of the Name Service Switch as both "NSS".
 
-![http://nsscache.googlecode.com/svn/wiki/plain-nss.png](https://github.com/google/nsscache/blob/master/images/plain-nss.png)
+![](https://github.com/google/nsscache/plain-nss.png)
 
 ```
 # /etc/nsswitch.conf
@@ -62,7 +62,7 @@ When an NSS function is called, the NSS implementation reads its configuration f
 
 ### NSS + RFC 2307 LDAP
 
-![http://nsscache.googlecode.com/svn/wiki/nss+ldap.png](http://nsscache.googlecode.com/svn/wiki/nss+ldap.png)
+![](https://github.com/google/nsscache/nss+ldap.png)
 
 ```
 # /etc/nsswitch.conf
@@ -77,7 +77,7 @@ This means that every query will translate into a TCP connection with handshake 
 
 ### Name Service Cache Daemon
 
-![http://nsscache.googlecode.com/svn/wiki/nssldap+nscd.png](http://nsscache.googlecode.com/svn/wiki/nssldap+nscd.png)
+![](https://github.com/google/nsscache/nssldap+nscd.png)
 
 So we also typically run a caching daemon, provided by GNU libc, called `nscd`.
 
