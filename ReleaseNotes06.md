@@ -1,0 +1,1 @@
+This initial release supports pulling `passwd`, `shadow`, and `group` maps from an RFC 2037 LDAP schema, and storing them in either Berkeley DB files (as used by `nss_db` or plain text files (much like /etc/passwd).
