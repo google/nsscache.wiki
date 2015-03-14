@@ -3,7 +3,7 @@ _From: [MotivationBehindNssCache](MotivationBehindNssCache)._
 
 # NSS Cache
 
-![](https://github.com/google/nsscache/wiki/nsscache.png)
+[[https://github.com/google/nsscache/wiki/nsscache.png]]
 
 `nsscache` is an abstraction expecting some **data source**, containing a map of etries, and a target **data cache** to write to.
 
