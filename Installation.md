@@ -7,6 +7,7 @@
   * run `./setup.py build`
   * run `sudo ./setup.py install --prefix=/usr/local`
   * `sudo chmod 0600 /etc/nsscache.conf`
+  * Make sure `makedb` is available on your system. On Ubuntu, `sudo apt-get install libnss-db`.
 
 (to use the libnss-cache NSS module)
   * download and unpack the libnss-cache tarball from the downloads page above
